@@ -1,0 +1,13 @@
+# Wickra Backtest Live
+
+> Run a wickra-backtest strategy spec in your browser on wickra-backtest-wasm — an equity curve bar by bar, byte-identical to the native engine. No backend.
+
+Edit a JSON strategy spec and watch the equity curve build bar by bar. The backtester runs in this page as wickra-backtest-wasm (https://www.npmjs.com/package/wickra-backtest-wasm), the same engine as the Python, Rust and Node packages, so the report matches theirs byte for byte.
+
+## Links
+
+- [Wickra Backtest](https://backtest.wickra.org)
+- [Documentation](https://docs.wickra.org)
+- [Wickra — the indicator core](https://wickra.org)
+- [Source on GitHub](https://github.com/wickra-lib/wickra-backtest-live)
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library and every product built on it.
