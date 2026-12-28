@@ -141,9 +141,11 @@ onMounted(runBacktest)
       </div>
     </header>
 
+    <main>
     <!-- HERO -->
     <header class="hero">
-      <h1>wickra <b>backtest</b></h1>
+      <!-- The page's one H1 is the description in index.html; this is the app's name. -->
+      <p class="hero-title">wickra <b>backtest</b></p>
       <nav class="topnav">
         <a href="#demo">Demo</a><a href="#spec">Spec</a><a href="#install">Install</a><a href="#cookbook">Cookbook</a>
       </nav>
@@ -294,6 +296,7 @@ onMounted(runBacktest)
       <div class="panel card cb"><h3>Funding carry <span class="muted">(perp)</span></h3><p>Hold when perpetual funding is negative — you get paid to hold — and charge funding to the position each bar. Needs a derivatives feed.</p></div>
       <div class="panel card cb"><h3>Order-book imbalance</h3><p>Trade off top-of-book bid/ask imbalance. Needs an order-book feed replayed alongside the candles.</p></div>
     </div>
+    </main>
 
     <footer class="wk-footer">
       <div class="wk-footer-badges">

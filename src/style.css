@@ -126,8 +126,10 @@ code { background: #0c111a; border: 1px solid var(--line); border-radius: 5px; p
 .loadbtn:hover { border-color: var(--gold); }
 
 /* hero heading (branded top bar now carries the mark; the hero keeps the title) */
-.hero h1 { font-size: 30px; margin: 0; letter-spacing: -0.5px; }
-.hero h1 b { color: var(--gold); }
+/* .hero-title is the app's name, styled as the H1 it was (bold as an h1 is by
+   default); the page's one H1 is the description in index.html. */
+.hero .hero-title { font-size: 30px; font-weight: bold; margin: 0; letter-spacing: -0.5px; }
+.hero .hero-title b { color: var(--gold); }
 
 /* ---------------------------------------------------------------------------
    Branded top bar + footer — shared shell with the Wickra ecosystem
